@@ -1,5 +1,5 @@
 # Student Mark Management System
-
+![My Image](images/photo1.png)
 Spring Boot 3 (Java 17) REST API + MySQL, with a Bootstrap 5 / Vanilla JS frontend served from `src/main/resources/static/`.
 
 ## Run

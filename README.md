@@ -1,7 +1,7 @@
 # Student Mark Management System
 
 ## Screenshots
-https://github.com/Sahanam123456/student-mark/issues/1#issue-6746370139
+[https://github.com/Sahanam123456/student-mark/issues/1#issue-6746370139](https://github.com/Sahanam123456/student-mark/issues/1#issue-6746370139)
 
 
 Spring Boot 3 (Java 17) REST API + MySQL, with a Bootstrap 5 / Vanilla JS frontend served from `src/main/resources/static/`.

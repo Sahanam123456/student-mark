@@ -1,16 +1,16 @@
 # Student Mark Management System
-# Student Mark Management System
+
 
 ## Screenshots
-# Screenshots
 
-![Image 1](images/photo%20(2).png)
 
-![Image 2](images/photo%20(3).png)
+![Image 1](images/photo(2).png)
 
-![Image 3](images/photo%20(1).png)
+![Image 2](images/photo(3).png)
 
-![Image 4](images/photo%20(4).png)
+![Image 3](images/photo(1).png)
+
+![Image 4](images/photo(4).png)
 Spring Boot 3 (Java 17) REST API + MySQL, with a Bootstrap 5 / Vanilla JS frontend served from `src/main/resources/static/`.
 
 ## Run

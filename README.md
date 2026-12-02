@@ -3,14 +3,13 @@
 
 ## Screenshots
 
+![Image 1](photo%20%281%29.png)
 
-![Image 1](images/photo(2).png)
+![Image 2](photo%20%282%29.png)
 
-![Image 2](images/photo(3).png)
+![Image 3](photo%20%283%29.png)
 
-![Image 3](images/photo(1).png)
-
-![Image 4](images/photo(4).png)
+![Image 4](photo%20%284%29.png)
 Spring Boot 3 (Java 17) REST API + MySQL, with a Bootstrap 5 / Vanilla JS frontend served from `src/main/resources/static/`.
 
 ## Run

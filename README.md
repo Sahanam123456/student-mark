@@ -1,13 +1,10 @@
 # Student Mark Management System
 
-
 ## Screenshots
-## Screenshots
-
-!(Downloads/image(1).png)
-!(Downloads/image(2).png)
-!(Downloads/image(3).png)
-!(Downloads/image(4).png)
+<img width="1905" height="948" alt="photo (1)" src="https://github.com/user-attachments/assets/b2c25cbe-3b75-46d0-84df-19c118dd785c" />
+<img width="1910" height="961" alt="photo (3)" src="https://github.com/user-attachments/assets/6b366939-1a90-4d7a-a29a-aef4f80b0c0b" />
+<img width="1910" height="939" alt="photo (4)" src="https://github.com/user-attachments/assets/9fdd1f24-5fd3-4f01-8720-1019a3111e28" />
+<img width="1910" height="975" alt="photo (2)" src="https://github.com/user-attachments/assets/37279436-45e6-48e1-8a0a-34bd3a9d4c67" />
 
 Spring Boot 3 (Java 17) REST API + MySQL, with a Bootstrap 5 / Vanilla JS frontend served from `src/main/resources/static/`.
 

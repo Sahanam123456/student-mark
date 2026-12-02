@@ -1,8 +1,13 @@
 # Student Mark Management System
 
 ## Screenshots
-[https://github.com/Sahanam123456/student-mark/issues/1#issue-6746370139](https://github.com/Sahanam123456/student-mark/issues/1#issue-6746370139)
+<img width="1910" height="975" alt="photo (2)" src="https://github.com/user-attachments/assets/ec371e1e-80ca-44de-881e-26cb96155dad" />
 
+<img width="1910" height="961" alt="photo (3)" src="https://github.com/user-attachments/assets/6d1dcacb-595b-434f-8ad5-392365d0bced" />
+
+<img width="1905" height="948" alt="photo (1)" src="https://github.com/user-attachments/assets/621e1f35-ee52-4504-8e73-bab87daac082" />
+
+<img width="1910" height="939" alt="photo (4)" src="https://github.com/user-attachments/assets/980f1dcb-d873-4a8d-abff-0238068fe929" />
 
 Spring Boot 3 (Java 17) REST API + MySQL, with a Bootstrap 5 / Vanilla JS frontend served from `src/main/resources/static/`.
 

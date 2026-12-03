@@ -141,12 +141,13 @@ Not deployed. The application runs locally at http://localhost:8080
 ## Screenshots
 
 ### Overview Dashboard
+#reports
 <img width="1910" height="975" alt="photo (2)" src="https://github.com/user-attachments/assets/ec371e1e-80ca-44de-881e-26cb96155dad" />
-
+#reports#overview
 <img width="1910" height="961" alt="photo (3)" src="https://github.com/user-attachments/assets/6d1dcacb-595b-434f-8ad5-392365d0bced" />
-
+#records
 <img width="1905" height="948" alt="photo (1)" src="https://github.com/user-attachments/assets/621e1f35-ee52-4504-8e73-bab87daac082" />
-
+#overview
 <img width="1910" height="939" alt="photo (4)" src="https://github.com/user-attachments/assets/980f1dcb-d873-4a8d-abff-0238068fe929" />
 
 ## Author Details
